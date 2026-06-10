@@ -1,1 +1,438 @@
+/* ============================================
+   ESTILOS PRINCIPAIS - FUTURO SUSTENTÁVEL
+   Cores: Azul (#0066cc) e Branco (#ffffff)
+   Sensações: Natureza, Sustentabilidade, Modernidade, Conscientização
+   ============================================ */
 
+/* Reset básico e configurações globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f0f8ff; /* azul bem clarinho para lembrar água */
+    transition: all 0.3s ease;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== BOTÃO DE ACESSIBILIDADE ===== */
+.botao-acessibilidade {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.btn-acessibilidade {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    transition: background 0.3s;
+}
+
+.btn-acessibilidade:hover {
+    background-color: #004c99;
+}
+
+.painel-acessibilidade {
+    position: absolute;
+    bottom: 60px;
+    right: 0;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    display: none;
+    gap: 8px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.2);
+    border: 1px solid #ccc;
+}
+
+.painel-acessibilidade button {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.painel-acessibilidade button:hover {
+    background-color: #004c99;
+}
+
+.painel-acessibilidade.visivel {
+    display: flex;
+}
+
+/* ===== ALTO CONTRASTE ===== */
+body.alto-contraste {
+    background-color: black;
+    color: #ffff00;
+}
+
+body.alto-contraste a,
+body.alto-contraste button,
+body.alto-contraste .btn-calcular {
+    background-color: #ffff00;
+    color: black;
+    border: 2px solid white;
+}
+
+body.alto-contraste .secao.fundo-claro {
+    background-color: #222;
+    color: #ffff00;
+}
+
+body.alto-contraste .card {
+    background-color: #111;
+    border: 2px solid #ffff00;
+    color: #ffff00;
+}
+
+body.alto-contraste table {
+    background-color: black;
+    border-color: #ffff00;
+}
+
+body.alto-contraste th,
+body.alto-contraste td {
+    border-color: #ffff00;
+    color: #ffff00;
+}
+
+/* ===== AJUSTE DE FONTE ===== */
+body.fonte-pequena {
+    font-size: 14px;
+}
+
+body.fonte-media {
+    font-size: 18px;
+}
+
+body.fonte-grande {
+    font-size: 22px;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+    background: linear-gradient(135deg, #0066cc 0%, #0099ff 100%);
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* ===== MENU DE NAVEGAÇÃO ===== */
+.menu-principal {
+    background-color: #ffffff;
+    border-bottom: 3px solid #0066cc;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.menu-principal ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.menu-principal li a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #0066cc;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.menu-principal li a:hover {
+    background-color: #0066cc;
+    color: white;
+}
+
+/* ===== SEÇÕES ===== */
+.secao {
+    padding: 60px 0;
+}
+
+.fundo-claro {
+    background-color: #ffffff;
+}
+
+.secao h2 {
+    color: #0066cc;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    border-left: 5px solid #0066cc;
+    padding-left: 20px;
+}
+
+.secao p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.secao ul {
+    margin-left: 40px;
+    margin-bottom: 20px;
+}
+
+.secao li {
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+/* Imagem destaque */
+.imagem-destaque {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 15px;
+    margin-top: 30px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== CARDS DE SOLUÇÕES ===== */
+.cards-solucoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #f9f9f9;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-left: 5px solid #0066cc;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: #0066cc;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.card p {
+    font-size: 1rem;
+    color: #555;
+}
+
+/* ===== CALCULADORA ===== */
+.calculadora {
+    background-color: #e6f3ff;
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #0066cc;
+}
+
+.campo input {
+    width: 100%;
+    max-width: 300px;
+    padding: 12px;
+    border: 2px solid #0066cc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.btn-calcular {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 10px;
+}
+
+.btn-calcular:hover {
+    background-color: #004c99;
+}
+
+.resultado {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+    border-left: 5px solid #0066cc;
+}
+
+.resultado h3 {
+    color: #0066cc;
+    margin-bottom: 10px;
+}
+
+.resultado.desperdicio-alto {
+    border-left-color: #ff6600;
+    background-color: #fff5e6;
+}
+
+.resultado.desperdicio-medio {
+    border-left-color: #ffcc00;
+    background-color: #fffbe6;
+}
+
+.resultado.desperdicio-baixo {
+    border-left-color: #00cc66;
+    background-color: #e6fff0;
+}
+
+/* ===== TABELA ===== */
+.tabela-responsiva {
+    overflow-x: auto;
+    margin: 30px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #0066cc;
+    color: white;
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: #f0f8ff;
+}
+
+.fonte-tabela {
+    font-size: 0.85rem;
+    color: #777;
+    text-align: right;
+}
+
+/* ===== RODAPÉ ===== */
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+footer p {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+    .menu-principal ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .menu-principal li a {
+        padding: 10px;
+    }
+    
+    .secao {
+        padding: 40px 0;
+    }
+    
+    .secao h2 {
+        font-size: 1.6rem;
+    }
+    
+    .cards-solucoes {
+        grid-template-columns: 1fr;
+    }
+    
+    header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .subtitulo {
+        font-size: 0.9rem;
+    }
+    
+    .botao-acessibilidade {
+        bottom: 10px;
+        right: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .btn-calcular {
+        width: 100%;
+    }
+    
+    .campo input {
+        max-width: 100%;
+    }
+    
+    th, td {
+        padding: 8px 10px;
+        font-size: 0.85rem;
+    }
+}
