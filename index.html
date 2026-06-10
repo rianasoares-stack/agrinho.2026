@@ -1,1 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Futuro Sustentável - Economize Água na Agricultura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <!-- Botão de acessibilidade fixo no canto -->
+    <div class="botao-acessibilidade" id="botaoAcessibilidade">
+        <button class="btn-acessibilidade" aria-label="Acessibilidade">♿ Acessibilidade</button>
+        <div class="painel-acessibilidade" id="painelAcessibilidade">
+            <button id="aumentarFonte" aria-label="Aumentar fonte">A+</button>
+            <button id="diminuirFonte" aria-label="Diminuir fonte">A-</button>
+            <button id="altoContraste" aria-label="Alto contraste">🌓 Alto Contraste</button>
+        </div>
+    </div>
+
+    <!-- Cabeçalho do site -->
+    <header>
+        <div class="container">
+            <h1>🌊 Futuro Sustentável</h1>
+            <p class="subtitulo">Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente</p>
+        </div>
+    </header>
+
+    <!-- Menu de navegação -->
+    <nav class="menu-principal">
+        <ul class="container">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#problema">Problema</a></li>
+            <li><a href="#solucoes">Soluções</a></li>
+            <li><a href="#calculadora">Calculadora</a></li>
+            <li><a href="#tabela">Tabela de Consumo</a></li>
+        </ul>
+    </nav>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <!-- Seção Início -->
+        <section id="inicio" class="secao">
+            <div class="container">
+                <h2>Bem-vindo ao Futuro Sustentável</h2>
+                <p>Este site foi criado para ajudar <strong>agricultores</strong> a compreenderem a importância da água na agricultura e aprenderem maneiras práticas de <strong>economizar água</strong> sem prejudicar a produção.</p>
+                <p>A água é um recurso essencial para o cultivo, mas seu desperdício pode comprometer as próximas gerações. Com pequenas mudanças no dia a dia, é possível produzir mais com menos água!</p>
+                <img src="https://via.placeholder.com/800x400?text=Agricultura+Sustentável" alt="Agricultura sustentável com irrigação eficiente" class="imagem-destaque">
+            </div>
+        </section>
+
+        <!-- Seção Problema -->
+        <section id="problema" class="secao fundo-claro">
+            <div class="container">
+                <h2>🌍 O problema: desperdício de água na agricultura</h2>
+                <article>
+                    <p>A agricultura é responsável por cerca de <strong>70% do consumo de água doce</strong> no mundo. Porém, grande parte dessa água é desperdiçada devido a:</p>
+                    <ul>
+                        <li>💧 Sistemas de irrigação ineficientes (como aspersão mal regulada);</li>
+                        <li>💧 Vazamentos em canais e tubulações;</li>
+                        <li>💧 Irrigação em horários inadequados (sol forte, aumentando a evaporação);</li>
+                        <li>💧 Falta de monitoramento do solo e das necessidades reais das plantas.</li>
+                    </ul>
+                    <p>Esse desperdício afeta não só o meio ambiente, mas também o bolso do agricultor e a segurança alimentar da população.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção Soluções -->
+        <section id="solucoes" class="secao">
+            <div class="container">
+                <h2>💡 Soluções sustentáveis para economizar água</h2>
+                <div class="cards-solucoes">
+                    <div class="card">
+                        <h3>🚿 Irrigação por gotejamento</h3>
+                        <p>Aplica água diretamente na raiz da planta, reduzindo o desperdício em até 60%.</p>
+                    </div>
+                    <div class="card">
+                        <h3>📊 Monitoramento do solo</h3>
+                        <p>Usar sensores de umidade evita irrigar quando o solo já está úmido.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🌧️ Captação de água da chuva</h3>
+                        <p>Armazenar água da chuva para períodos de estiagem reduz o uso de fontes subterrâneas.</p>
+                    </div>
+                    <div class="card">
+                        <h3>⏰ Irrigação noturna</h3>
+                        <p>Regar à noite ou no início da manhã diminui a perda por evaporação.</p>
+                    </div>
+                    <div class="card">
+                        <h3>🔄 Reúso de água</h3>
+                        <p>Tratar e reutilizar água de lavagem de equipamentos e estábulos.</p>
+                    </div>
+                    <div class="card">
+                        <h3>📈 Planejamento de culturas</h3>
+                        <p>Escolher plantas adaptadas ao clima local reduz a necessidade de irrigação.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Calculadora (FUNCIONALIDADE PRINCIPAL em JavaScript) -->
+        <section id="calculadora" class="secao fundo-claro">
+            <div class="container">
+                <h2>🧮 Calculadora de Consumo de Água</h2>
+                <p>Descubra se o seu uso de água na agricultura está adequado e receba dicas personalizadas!</p>
+                
+                <div class="calculadora">
+                    <div class="campo">
+                        <label for="litrosDia">Quantos litros de água você usa por dia na irrigação?</label>
+                        <input type="number" id="litrosDia" placeholder="Ex: 5000" value="5000">
+                        <span>litros/dia</span>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="areaHectares">Qual o tamanho da sua área plantada?</label>
+                        <input type="number" id="areaHectares" placeholder="Ex: 2" value="2" step="0.1">
+                        <span>hectares</span>
+                    </div>
+                    
+                    <button id="calcularConsumo" class="btn-calcular">Calcular Consumo</button>
+                    
+                    <div id="resultadoCalculadora" class="resultado">
+                        <!-- O resultado será exibido aqui via JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Tabela de Consumo -->
+        <section id="tabela" class="secao">
+            <div class="container">
+                <h2>📊 Tabela de Consumo de Água por Cultura</h2>
+                <p>Referência de consumo médio de água por hectare para diferentes culturas:</p>
+                
+                <div class="tabela-responsiva">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Cultura</th>
+                                <th>Consumo médio (litros/hectare/dia)</th>
+                                <th>Nível de desperdício comum</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Milho</td><td>3.500 - 5.000 L</td><td>Irrigação por aspersão mal regulada</td></tr>
+                            <tr><td>Soja</td><td>2.500 - 4.000 L</td><td>Falta de monitoramento do solo</td></tr>
+                            <tr><td>Feijão</td><td>3.000 - 4.500 L</td><td>Irrigação em horários quentes</td></tr>
+                            <tr><td>Hortaliças</td><td>4.000 - 6.000 L</td><td>Vazamentos em gotejadores</td></tr>
+                            <tr><td>Arroz</td><td>8.000 - 12.000 L</td><td>Lâmina de água excessiva</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="fonte-tabela">Fonte: dados referenciais para conscientização ambiental.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>© 2026 - Futuro Sustentável | Concurso Agrinho</p>
+            <p>🌱 "Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente"</p>
+            <p>Projeto desenvolvido para conscientizar agricultores sobre o uso racional da água.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
